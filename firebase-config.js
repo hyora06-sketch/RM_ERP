@@ -1,9 +1,8 @@
-// Firebase 콘솔 > 프로젝트 설정 > 내 앱(웹)에서 복사한 값으로 바꿔 주세요.
 window.FIREBASE_CONFIG = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyAi9alb7wp5MZUrAOL5f50F05n_-M44E_A",
+  authDomain: "rm-erp-1321d.firebaseapp.com",
+  projectId: "rm-erp-1321d",
+  storageBucket: "rm-erp-1321d.firebasestorage.app",
+  messagingSenderId: "772026845979",
+  appId: "1:772026845979:web:87867cfc28119aa44161be"
 };
