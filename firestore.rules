@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 아래 목록에 적은 Google 계정만 읽고 쓸 수 있습니다. 계정을 추가하려면 이메일을 더하고 다시 배포하세요.
+    function allowed() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email in [
+          "you@example.com",
+          "teammate@example.com"
+        ];
+    }
+    match /{document=**} {
+      allow read, write: if allowed();
+    }
+  }
+}
